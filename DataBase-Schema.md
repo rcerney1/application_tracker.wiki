@@ -1,1 +1,1 @@
-Here I will add the database schema
+![image](https://github.com/user-attachments/assets/5e0d2a58-134c-4490-9290-ddbb434d56d8)
